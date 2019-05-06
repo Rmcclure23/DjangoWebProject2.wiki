@@ -1,2 +1,0 @@
-# ### **Welcome to the KZ Customer Service!!!** 
-DjangoWebProject2 wiki!
