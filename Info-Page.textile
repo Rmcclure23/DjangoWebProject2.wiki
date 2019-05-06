@@ -1,5 +1,5 @@
 **## "Customer Information"**
-Name:
+!(../images/homepage/2018/KZ-RV-Family-Camping-Hiking-Outdoors.jpg)!Name:
 Number:
 E-Mail:
 Vin:
@@ -9,7 +9,6 @@ DOP:
 Purchasing Dealer Name:
 Number:
 E-Mail:
-
 
 **"Service Center Information"**
 Name:
